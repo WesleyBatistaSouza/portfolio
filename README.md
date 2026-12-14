@@ -1,6 +1,6 @@
 # Portfólio — Wesley Batista
 
-Wesley Batista, desenvolvedor full stack em formação (React.js, Node.js, Express e MySQL), estudante de Engenharia de Software em Rio das Ostras – RJ.
+Wesley Batista, desenvolvedor full stack (React.js, Node.js, Express e MySQL), estudante de Engenharia de Software em Rio das Ostras – RJ.
 
 **Portfólio:** https://wesleybatistasouza.github.io/portfolio/
 
