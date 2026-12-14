@@ -1,12 +1,12 @@
 # Portfólio — Wesley Batista
 
-Portfólio pessoal de Wesley Batista, desenvolvedor full stack em formação (React.js, Node.js, Express e MySQL), estudante de Engenharia de Software em Rio das Ostras – RJ.
+Wesley Batista, desenvolvedor full stack em formação (React.js, Node.js, Express e MySQL), estudante de Engenharia de Software em Rio das Ostras – RJ.
 
-**No ar:** https://wesleybatistasouza.github.io/portfolio/
+**Portfólio:** https://wesleybatistasouza.github.io/portfolio/
 
 ## Sobre
 
-Página única construída com HTML, CSS e JavaScript puro, sem frameworks: design responsivo em tema escuro, navegação fixa, animações de entrada ao rolar a página e seções de sobre, projetos, stack, trajetória e contato.
+Portfólio construído com HTML, CSS e JavaScript puro, sem frameworks: design responsivo em tema dark, navegação fixa, animações de entrada ao rolar a página e seções de sobre, projetos, stack, trajetória e contato.
 
 ## Projeto em destaque
 
