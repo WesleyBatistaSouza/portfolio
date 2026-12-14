@@ -30,10 +30,11 @@
       radial-gradient(560px 380px at 12% -6%,rgba(124,58,237,.22),transparent 65%),
       radial-gradient(640px 420px at 92% 8%,rgba(6,182,212,.16),transparent 65%),
       radial-gradient(700px 500px at 50% 115%,rgba(124,58,237,.12),transparent 65%);}
-  header,main,footer{position:relative;z-index:1}
+  main,footer{position:relative;z-index:1}
+  header{position:sticky;top:0;z-index:100}
 
   /* navegação */
-  nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,14,23,.72);border-bottom:1px solid var(--line)}
+  nav{position:relative;backdrop-filter:blur(14px);background:rgba(10,14,23,.72);border-bottom:1px solid var(--line)}
   .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
   .logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:.2px}
   .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -67,7 +68,7 @@
   .stat span{color:var(--muted);font-size:.9rem}
 
   /* seções */
-  section{padding:72px 0}
+  section{padding:72px 0;scroll-margin-top:76px}
   .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:600;color:var(--cyan);margin-bottom:10px}
   section h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin-bottom:18px}
   .lead{color:var(--muted);max-width:720px;font-size:1.05rem}
@@ -248,13 +249,6 @@
           <p>Aplicação que consome uma API de clima e exibe as condições do tempo da cidade pesquisada, com busca e exibição dinâmica dos dados.</p>
           <ul class="tags"><li>JavaScript</li><li>Consumo de API</li><li>HTML</li><li>CSS</li></ul>
           <div class="links"><a href="https://github.com/WesleyBatistaSouza/previsao-do-tempo" target="_blank" rel="noopener">Repositório →</a></div>
-        </article>
-
-        <article class="proj reveal">
-          <h3>Este portfólio</h3>
-          <p>Portfólio pessoal construído do zero com HTML, CSS e JavaScript puro, design responsivo e animações de entrada, publicado no GitHub Pages.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
-          <div class="links"><a href="https://github.com/WesleyBatistaSouza/portfolio" target="_blank" rel="noopener">Repositório →</a></div>
         </article>
       </div>
     </div>
